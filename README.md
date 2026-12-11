@@ -1,28 +1,28 @@
 # Salariu Brut-Neto RS 2026
 
-Calculator brut-neto Serbia 2026. Salariu net din brut, contribuții angajat și angajator, impozit 10%, cost total angajator. Coeficienți 2026 (RS). Single-file, offline, fără server.
+Gross-to-net salary calculator Serbia 2026. Net salary from gross, employee and employer contributions, 10% income tax, total employer cost. 2026 coefficients (RS). Single-file, offline, no server.
 
-## Utilizare
+## Usage
 
-Deschide `index.html` în orice browser modern. Introdu salariul brut lunar în RSD și apasă "Calculatează". Toate verificările rulează local, în browser. Nicio date nu este trimisă pe server.
+Open `index.html` in any modern browser. Enter the monthly gross salary in RSD and press "Calculate". All calculations run locally in the browser. No data is sent to the server.
 
-## Caracteristici
+## Features
 
-- Brut → Net (RSD)
-- Contribuții angajat 19,9% (PIO 14%, sănătate 5,15%, somaj 0,75%)
-- Contribuții angajator 15,15% (PIO 10%, sănătate 5,15%)
-- Impozit salar 10% (pe baza minus suma neimpozabilă de 34.221 RSD)
-- Cost total angajator
-- Breakdown detaliat în tabel
-- Limbi: ro, en, sr-Latn, sr-Cyrl
+- Gross → Net (RSD)
+- Employee contributions 19.9% (PIO 14%, health 5.15%, unemployment 0.75%)
+- Employer contributions 15.15% (PIO 10%, health 5.15%)
+- Salary tax 10% (on taxable base minus non-taxable amount of 34.221 RSD)
+- Total employer cost
+- Detailed breakdown table
+- Languages: ro, en, sr-Latn, sr-Cyrl
 - Offline, single file
 
-## Coeficienți 2026 (RS)
+## 2026 Coefficients (RS)
 
-- Suma neimpozabilă: 34.221 RSD/lună
-- Bază contribuții: 51.297 – 732.820 RSD
-- Impozit salar: 10% (flat)
+- Non-taxable amount: 34.221 RSD/month
+- Contribution base: 51.297 – 732.820 RSD
+- Salary tax: 10% (flat)
 
-## Licență
+## License
 
 Apache-2.0
