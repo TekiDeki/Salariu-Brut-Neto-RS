@@ -2,6 +2,10 @@
 
 Gross-to-net salary calculator Serbia 2026. Net salary from gross, employee and employer contributions, 10% income tax, total employer cost. 2026 coefficients (RS). Single-file, offline, no server.
 
+Or visit the live version: https://tekideki.github.io/Salariu-Brut-Neto-RS/
+
+Source: https://github.com/TekiDeki/Salariu-Brut-Neto-RS
+
 ## Usage
 
 Open `index.html` in any modern browser. Enter the monthly gross salary in RSD and press "Calculate". All calculations run locally in the browser. No data is sent to the server.
@@ -25,4 +29,8 @@ Open `index.html` in any modern browser. Enter the monthly gross salary in RSD a
 
 ## License
 
-Apache-2.0
+Apache-2.0. See `LICENSE`.
+
+## Sponsor
+
+Support TekiDeki: https://paypal.me/TekiDeki
